@@ -1,0 +1,15 @@
+query_id,query,tipe,relevant_docs,kriteria_relevansi
+Q1,contoh surat lamaran kerja,umum,D3;D9;D20;D21;D22;D23;D26;D33;D61;D64;D67,"Contoh/panduan menulis surat lamaran kerja (termasuk application letter dan cover letter). Amplop, email lamaran, dan surat keterangan/rekomendasi tidak dihitung."
+Q2,cara membuat CV,umum,D15;D27;D50;D51;D68;D69;D70;D80;D110;D111;D114;D115;D116;D117;D118,"Panduan, template, atau contoh pembuatan CV secara utuh. Panduan untuk satu bagian CV saja (deskripsi diri, pengalaman organisasi, keahlian) dan perbandingan CV vs resume tidak dihitung."
+Q3,tips menjawab pertanyaan interview kerja,umum,D54;D65;D74;D76;D119;D120;D122;D127,"Tips, daftar pertanyaan, atau contoh jawaban saat interview/wawancara kerja. Penjadwalan ulang, balasan email, dan tanda diterima kerja tidak dihitung."
+Q4,melamar kerja lewat email,umum,D4;D25;D29;D30;D72,"Menulis dan mengirim lamaran kerja melalui email (isi/body email, kata-kata pembuka, follow up lamaran). Balasan email interview dan cara membuat akun email tidak dihitung."
+Q5,syarat kerja di bank,umum,D14;D26;D41;D42;D45;D46,"Informasi pekerjaan di bank sebagai topik utama: syarat, posisi, gaji, rekrutmen, atau lamaran ke bank."
+Q6,perbedaan CV dan resume,pendek-spesifik,D48,Membahas perbedaan CV dan resume sebagai topik utama.
+Q7,BPJS ketenagakerjaan,pendek-spesifik,D57;D124;D125,"Membahas BPJS Ketenagakerjaan (pencairan, iuran, perhitungan). BPJS Kesehatan tidak dihitung."
+Q8,syarat membuat SKCK,pendek-spesifik,D17;D18,"Syarat, biaya, dan prosedur pembuatan atau perpanjangan SKCK. Dokumen yang hanya menyebut SKCK sebagai salah satu berkas lamaran tidak dihitung."
+Q9,surat izin cuti kerja,umum,D40;D89;D90;D91,"Contoh surat atau aturan izin tidak masuk kerja dan cuti (melahirkan, menikah, izin biasa)."
+Q10,tes kepribadian psikotes,pendek-spesifik,D87;D106,"Membahas tes psikologi/kepribadian dalam seleksi kerja (jenis tes kepribadian, tes Wartegg)."
+Q11,soft skill dan hard skill,umum,D43;D49;D96,Soft skill/hard skill sebagai topik utama (frasa tersebut muncul >= 10 kali dan menjadi inti pembahasan).
+Q12,proses seleksi rekrutmen perusahaan,umum,D35;D38;D46;D47;D82;D85;D104;D108;D109,"Informasi proses rekrutmen/seleksi pada perusahaan atau instansi tertentu (syarat, tahapan, cara daftar)."
+Q13,offering letter,pendek-spesifik,D75,Membahas offering letter sebagai topik utama.
+Q14,negosiasi gaji,pendek-spesifik,D105,Membahas cara negosiasi gaji sebagai topik utama.
